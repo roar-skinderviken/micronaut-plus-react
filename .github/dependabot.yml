@@ -6,6 +6,15 @@ updates:
       interval: monthly
       time: "03:00"
       timezone: Europe/Oslo
+    groups:
+      micronaut:
+        patterns:
+          - "io.micronaut.application"
+          - "io.micronaut.platform:micronaut-parent"
+      kotlin-toolchain:
+        patterns:
+          - "org.jetbrains.kotlin.jvm"
+          - "com.google.devtools.ksp"
 
   - package-ecosystem: npm
     versioning-strategy: increase
@@ -15,6 +24,9 @@ updates:
       time: "03:00"
       timezone: Europe/Oslo
     open-pull-requests-limit: 99
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
     groups:
       npm-dependencies:
         patterns:

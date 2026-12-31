@@ -1,14 +1,16 @@
 [versions]
-micronaut-platform-version = "4.10.13"
-kotlin-version = "2.3.21"
-devtools-ksp-version = "2.3.9"
-micronaut-application-version = "4.6.2"
+micronaut-platform-version = "5.2.11"
+kotlin-version = "2.4.0"
+devtools-ksp-version = "2.3.7"
+micronaut-application-version = "5.1.0"
+jackson-kotlin-version = "2.23.1"
 frontend-jdk21-version = "10.0.0"
 
 [libraries]
 kotlin-stdlib-jdk8 = { module = "org.jetbrains.kotlin:kotlin-stdlib-jdk8", version.ref = "kotlin-version" }
 kotlin-reflect = { module = "org.jetbrains.kotlin:kotlin-reflect", version.ref = "kotlin-version" }
 micronautPlatform = { group = "io.micronaut.platform", name = "micronaut-parent", version.ref = "micronaut-platform-version" }
+jackson-module-kotlin = { module = "com.fasterxml.jackson.module:jackson-module-kotlin", version.ref = "jackson-kotlin-version" }
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-version" }

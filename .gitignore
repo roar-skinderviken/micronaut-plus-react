@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+.kotlin/
+**/build/
+
+# IntelliJ IDEA
+.idea/
+
+# Frontend-generated files
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+frontend/.frontend-gradle-plugin/
+*.tsbuildinfo

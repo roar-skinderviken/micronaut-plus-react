@@ -15,17 +15,16 @@ dependencies {
 
     compileOnly("io.micronaut:micronaut-http-client")
     runtimeOnly("ch.qos.logback:logback-classic")
-    runtimeOnly("com.fasterxml.jackson.module:jackson-module-kotlin")
+    runtimeOnly(libs.jackson.module.kotlin)
     testImplementation("io.micronaut:micronaut-http-client")
 }
 
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
     compilerOptions {
         freeCompilerArgs
             .addAll(
-                "-Xjsr305=strict",
-                "-Xannotation-default-target=param-property"
+                "-Xjsr305=strict"
             )
     }
 }
