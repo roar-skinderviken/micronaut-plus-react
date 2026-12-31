@@ -1,7 +1,7 @@
 [versions]
 micronaut-platform-version = "5.2.11"
-kotlin-version = "2.4.0"
-devtools-ksp-version = "2.3.7"
+kotlin-version = "2.5.0"
+devtools-ksp-version = "2.3.16"
 micronaut-application-version = "5.1.0"
 jackson-kotlin-version = "2.23.1"
 frontend-jdk21-version = "10.0.0"
